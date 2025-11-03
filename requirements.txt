@@ -1,0 +1,37 @@
+###########################################################
+#  System dependencies (Linux users only)
+#  Run these commands before installing Python packages:
+#
+#  sudo apt update
+#  sudo apt install -y portaudio19-dev python3-tk ffmpeg
+#
+#  These provide:
+#   - portaudio19-dev → microphone input (for PyAudio)
+#   - python3-tk      → Tkinter GUI support
+#   - ffmpeg          → audio/video decoding (for moviepy & pydub)
+###########################################################
+
+# === Core Speech Recognition ===
+SpeechRecognition>=3.10.0
+
+# For microphone input (requires PortAudio system package)
+pyaudio>=0.2.14
+
+# === GUI (Tkinter) ===
+# Tkinter is included in most Python installations.
+
+# === Translation ===
+# deep-translator 1.11.4+ includes LibreTranslateTranslator & GoogleTranslator
+deep-translator>=1.11.4
+
+# === (Optional) Video/Audio Handling (for video-to-text features) ===
+moviepy>=2.0.0
+pydub>=0.25.1
+imageio[ffmpeg]>=2.33.0
+
+# === Utility Dependencies (used internally by moviepy/deep-translator) ===
+numpy>=1.23.0
+pillow>=10.0.0
+decorator>=5.1.1
+proglog>=0.1.10
+python-dotenv>=1.0.1
